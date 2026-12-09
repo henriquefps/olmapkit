@@ -1,7 +1,7 @@
 // Builds the OLMapKit icon set from one glyph definition (hfps style: viewBox 128, rx 28, #5b7a3a).
 //   docs/img/icon.svg, icon-light.svg, icon.png (1024)
 //   demo/icon.svg, favicon.ico (16/32/48), apple-touch-icon.png (180), icon-192.png, icon-512.png
-// Dev-only: uses sharp, which is already present via wrangler's dependencies (not a runtime dep).
+// Dev-only: uses sharp, which is already present via the wrangler dependency (not a runtime dep).
 // Usage: node scripts/build-icons.mjs
 import { writeFile } from 'node:fs/promises';
 import sharp from 'sharp';
